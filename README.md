@@ -45,8 +45,7 @@ Input Image (28×28px)  →  CNN  →  Digit Prediction (0–9)
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/your-username/MNIST-CNN.git
-cd MNIST-CNN
+git clone https://github.com/sudhanwa755/CNN-project-for-MNIST
 ```
 
 ### 2. Install dependencies
@@ -56,7 +55,7 @@ pip install tensorflow numpy matplotlib seaborn scikit-learn
 
 ### 3. Run
 ```bash
-python cnn_mnist.py
+python CNN_project_for_MNlST.ipynb
 ```
 
 That's it. The MNIST dataset downloads automatically on first run.
@@ -67,8 +66,7 @@ That's it. The MNIST dataset downloads automatically on first run.
 
 ```
 MNIST-CNN/
-├── cnn_mnist.py        # Main training script
-├── requirements.txt    # Python dependencies
+├── CNN_project_for_MNlST.ipynb       # Main training script
 └── README.md
 ```
 
